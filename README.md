@@ -1,7 +1,7 @@
 # Beyond the traditional three: A comprehensive model-fit assessment of phenotypic evolution in the fossil record
 
 
-__Article:__ [Published](https://doi.org/10.1017/pab.2026.10126)
+__Article:__ [https://doi.org/10.1017/pab.2026.10126]
 
 __Authors:__ Vilde Bruhn Kinneberg<sup>*1†</sup>, Marion Thaureau<sup>*1‡</sup> and Kjetil Lysne Voje<sup>1</sup>
 
