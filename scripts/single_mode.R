@@ -22,7 +22,7 @@ rm(list = ls())
 library(evoTS)
 library(adePEM)
 library(tidyverse)
-library(paleoTS)1
+library(paleoTS)
 
 # set working directory
 PATH = "[PATH_TO_MAIN_FOLDER]"
